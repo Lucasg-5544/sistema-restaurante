@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produtos • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Administrador</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="admin.html">Dashboard</a>
+          <a class="nav-link" data-role-nav href="produtos.html">Produtos</a>
+          <a class="nav-link" data-role-nav href="usuarios.html">Usuários</a>
+          <a class="nav-link" data-role-nav href="delivery.html"
+            >Delivery / iFood</a
+          >
+          <a class="nav-link" data-role-nav href="relatorios.html"
+            >Relatórios</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>Gabriel Lohan</strong>
+          <span>Administrador</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Produtos</h2>
+            <p>Catálogo de itens vendidos no restaurante</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="row-between">
+            <div class="row" style="flex: 1">
+              <input class="input" placeholder="Buscar produto..." />
+              <select title="meals" class="select">
+                <option>Todas as categorias</option>
+                <option>Lanches</option>
+                <option>Pizzas</option>
+                <option>Bebidas</option>
+              </select>
+            </div>
+            <a class="btn primary" href="cadastro-produto.html"
+              >+ Novo Produto</a
+            >
+          </div>
+          <div class="card mt-6 table-wrap">
+            <table>
+              <tr>
+                <th>Nome</th>
+                <th>Categoria</th>
+                <th>Preço</th>
+                <th>Status</th>
+                <th>Ações</th>
+              </tr>
+              <tr>
+                <td>X-Burguer</td>
+                <td>Lanches</td>
+                <td>R$ 18,00</td>
+                <td><span class="badge success">Ativo</span></td>
+                <td>Editar</td>
+              </tr>
+              <tr>
+                <td>Pizza Calabresa</td>
+                <td>Pizzas</td>
+                <td>R$ 42,00</td>
+                <td><span class="badge success">Ativo</span></td>
+                <td>Editar</td>
+              </tr>
+              <tr>
+                <td>Coca-Cola 1L</td>
+                <td>Bebidas</td>
+                <td>R$ 10,00</td>
+                <td><span class="badge success">Ativo</span></td>
+                <td>Editar</td>
+              </tr>
+              <tr>
+                <td>Batata Frita</td>
+                <td>Porções</td>
+                <td>R$ 15,00</td>
+                <td><span class="badge warning">Inativo</span></td>
+                <td>Editar</td>
+              </tr>
+              <tr>
+                <td>Pudim</td>
+                <td>Sobremesas</td>
+                <td>R$ 12,00</td>
+                <td><span class="badge success">Ativo</span></td>
+                <td>Editar</td>
+              </tr>
+            </table>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

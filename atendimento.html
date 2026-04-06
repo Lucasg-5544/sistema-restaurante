@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mesas e Atendimento • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Atendimento</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="atendimento.html">Mesas</a>
+          <a class="nav-link" data-role-nav href="comanda.html">Comanda</a>
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>Lucas Gabriel</strong>
+          <span>Atendimento</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Mesas e Atendimento</h2>
+            <p>Mapa visual de ocupação e comandas</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="grid grid-4">
+            <a class="mesa livre" href="comanda.html"
+              ><h4>Mesa 01</h4>
+              <p>🟢 Livre</p></a
+            >
+            <a class="mesa ocupada" href="comanda.html"
+              ><h4>Mesa 02</h4>
+              <p>🟡 Ocupada</p></a
+            >
+            <a class="mesa ocupada" href="comanda.html"
+              ><h4>Mesa 03</h4>
+              <p>🟡 Ocupada</p></a
+            >
+            <a class="mesa livre" href="comanda.html"
+              ><h4>Mesa 04</h4>
+              <p>🟢 Livre</p></a
+            >
+            <a class="mesa fechando" href="comanda.html"
+              ><h4>Mesa 05</h4>
+              <p>🔴 Fechando</p></a
+            >
+            <a class="mesa livre" href="comanda.html"
+              ><h4>Mesa 06</h4>
+              <p>🟢 Livre</p></a
+            >
+            <a class="mesa ocupada" href="comanda.html"
+              ><h4>Mesa 07</h4>
+              <p>🟡 Ocupada</p></a
+            >
+            <a class="mesa livre" href="comanda.html"
+              ><h4>Mesa 08</h4>
+              <p>🟢 Livre</p></a
+            >
+          </div>
+          <div class="card mt-6">
+            <h3>Legenda</h3>
+            <div class="row mt-4">
+              <span class="badge success">Livre</span>
+              <span class="badge warning">Ocupada</span>
+              <span class="badge danger">Fechando / Conta solicitada</span>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Administrativo • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Administrador</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="admin.html">Dashboard</a>
+          <a class="nav-link" data-role-nav href="produtos.html">Produtos</a>
+          <a class="nav-link" data-role-nav href="usuarios.html">Usuários</a>
+          <a class="nav-link" data-role-nav href="delivery.html"
+            >Delivery / iFood</a
+          >
+          <a class="nav-link" data-role-nav href="relatorios.html"
+            >Relatórios</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>Gabriel Lohan</strong>
+          <span>Administrador</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Dashboard Administrativo</h2>
+            <p>Visão geral do restaurante, indicadores e operação</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="grid grid-4">
+            <div class="card kpi">
+              <div class="label">Faturamento Hoje</div>
+              <div class="value">R$ 2.450,00</div>
+              <span class="tag">+12%</span>
+            </div>
+            <div class="card kpi">
+              <div class="label">Pedidos Hoje</div>
+              <div class="value">83</div>
+              <span class="tag">+8%</span>
+            </div>
+            <div class="card kpi">
+              <div class="label">Ticket Médio</div>
+              <div class="value">R$ 29,50</div>
+              <span class="tag">+3%</span>
+            </div>
+            <div class="card kpi">
+              <div class="label">Pedidos iFood</div>
+              <div class="value">17</div>
+              <span class="tag">Online</span>
+            </div>
+          </div>
+          <div class="grid grid-3 mt-6">
+            <div class="card" style="grid-column: span 2">
+              <h3>Visão Geral de Vendas</h3>
+              <p>Gráfico ilustrativo do volume de vendas ao longo do dia.</p>
+              <div
+                style="
+                  height: 260px;
+                  border-radius: 22px;
+                  background: linear-gradient(180deg, #eff6ff, #dbeafe);
+                  border: 1px solid #bfdbfe;
+                  display: flex;
+                  align-items: flex-end;
+                  gap: 16px;
+                  padding: 22px;
+                  margin-top: 18px;
+                "
+              >
+                <div
+                  style="
+                    height: 42%;
+                    flex: 1;
+                    background: #93c5fd;
+                    border-radius: 18px 18px 0 0;
+                  "
+                ></div>
+                <div
+                  style="
+                    height: 60%;
+                    flex: 1;
+                    background: #60a5fa;
+                    border-radius: 18px 18px 0 0;
+                  "
+                ></div>
+                <div
+                  style="
+                    height: 78%;
+                    flex: 1;
+                    background: #3b82f6;
+                    border-radius: 18px 18px 0 0;
+                  "
+                ></div>
+                <div
+                  style="
+                    height: 54%;
+                    flex: 1;
+                    background: #2563eb;
+                    border-radius: 18px 18px 0 0;
+                  "
+                ></div>
+                <div
+                  style="
+                    height: 82%;
+                    flex: 1;
+                    background: #1d4ed8;
+                    border-radius: 18px 18px 0 0;
+                  "
+                ></div>
+                <div
+                  style="
+                    height: 68%;
+                    flex: 1;
+                    background: #1e40af;
+                    border-radius: 18px 18px 0 0;
+                  "
+                ></div>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Alertas do Sistema</h3>
+              <div class="list mt-4">
+                <div class="notice">
+                  2 pedidos estão próximos do tempo limite de preparo.
+                </div>
+                <div class="badge success">Integração iFood conectada</div>
+                <div class="badge warning">3 itens com estoque baixo</div>
+                <div class="badge info">Fechamento do caixa pendente</div>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-2 mt-6">
+            <div class="card">
+              <h3>Produtos mais vendidos</h3>
+              <table>
+                <tr>
+                  <th>Produto</th>
+                  <th>Qtd.</th>
+                  <th>Receita</th>
+                </tr>
+                <tr>
+                  <td>X-Burguer</td>
+                  <td>31</td>
+                  <td>R$ 558,00</td>
+                </tr>
+                <tr>
+                  <td>Pizza Calabresa</td>
+                  <td>22</td>
+                  <td>R$ 924,00</td>
+                </tr>
+                <tr>
+                  <td>Coca-Cola 1L</td>
+                  <td>19</td>
+                  <td>R$ 190,00</td>
+                </tr>
+                <tr>
+                  <td>Batata Frita</td>
+                  <td>16</td>
+                  <td>R$ 240,00</td>
+                </tr>
+              </table>
+            </div>
+            <div class="card">
+              <h3>Pedidos recentes</h3>
+              <table>
+                <tr>
+                  <th>Pedido</th>
+                  <th>Origem</th>
+                  <th>Status</th>
+                </tr>
+                <tr>
+                  <td>#1043</td>
+                  <td>Salão</td>
+                  <td><span class="badge success">Pago</span></td>
+                </tr>
+                <tr>
+                  <td>#1044</td>
+                  <td>Balcão</td>
+                  <td><span class="badge warning">Em preparo</span></td>
+                </tr>
+                <tr>
+                  <td>#1045</td>
+                  <td>iFood</td>
+                  <td><span class="badge info">Aceito</span></td>
+                </tr>
+                <tr>
+                  <td>#1046</td>
+                  <td>Salão</td>
+                  <td><span class="badge success">Finalizado</span></td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Usuários • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Administrador</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="admin.html">Dashboard</a>
+          <a class="nav-link" data-role-nav href="produtos.html">Produtos</a>
+          <a class="nav-link" data-role-nav href="usuarios.html">Usuários</a>
+          <a class="nav-link" data-role-nav href="delivery.html"
+            >Delivery / iFood</a
+          >
+          <a class="nav-link" data-role-nav href="relatorios.html"
+            >Relatórios</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>Gabriel Lohan</strong>
+          <span>Administrador</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Usuários</h2>
+            <p>Gestão de acessos e perfis do sistema</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="row-between">
+            <input
+              class="input"
+              style="max-width: 420px"
+              placeholder="Buscar usuário..."
+            />
+            <a class="btn primary" href="cadastro-usuario.html"
+              >+ Novo Usuário</a
+            >
+          </div>
+          <div class="card mt-6 table-wrap">
+            <table>
+              <tr>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Cargo</th>
+                <th>Status</th>
+                <th>Ações</th>
+              </tr>
+              <tr>
+                <td>Gabriel Lohan</td>
+                <td>gabriel@email.com</td>
+                <td>Administrador</td>
+                <td><span class="badge success">Ativo</span></td>
+                <td>Editar</td>
+              </tr>
+              <tr>
+                <td>João Gustavo</td>
+                <td>caixa@email.com</td>
+                <td>Caixa</td>
+                <td><span class="badge success">Ativo</span></td>
+                <td>Editar</td>
+              </tr>
+              <tr>
+                <td>José Isaias</td>
+                <td>cozinha@email.com</td>
+                <td>Cozinha</td>
+                <td><span class="badge success">Ativo</span></td>
+                <td>Editar</td>
+              </tr>
+              <tr>
+                <td>Lucas Gabriel</td>
+                <td>atendimento@email.com</td>
+                <td>Atendimento</td>
+                <td><span class="badge success">Ativo</span></td>
+                <td>Editar</td>
+              </tr>
+            </table>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

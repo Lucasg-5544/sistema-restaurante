@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedidos Delivery / iFood • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Administrador</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="admin.html">Dashboard</a>
+          <a class="nav-link" data-role-nav href="produtos.html">Produtos</a>
+          <a class="nav-link" data-role-nav href="usuarios.html">Usuários</a>
+          <a class="nav-link" data-role-nav href="delivery.html"
+            >Delivery / iFood</a
+          >
+          <a class="nav-link" data-role-nav href="relatorios.html"
+            >Relatórios</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>Gabriel Lohan</strong>
+          <span>Administrador</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Pedidos Delivery / iFood</h2>
+            <p>Central de pedidos externos e integração</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="grid grid-3">
+            <div class="kanban-col">
+              <h3>Novos</h3>
+              <div class="list">
+                <div class="pedido-card">
+                  <h4>Pedido #D120</h4>
+                  <p>Cliente: Ana • iFood</p>
+                  <p>Total: R$ 57,00</p>
+                  <div class="mt-4">
+                    <span class="badge info">Aguardando aceite</span>
+                  </div>
+                </div>
+                <div class="pedido-card">
+                  <h4>Pedido #D121</h4>
+                  <p>Cliente: Lucas • iFood</p>
+                  <p>Total: R$ 39,00</p>
+                  <div class="mt-4">
+                    <span class="badge info">Aguardando aceite</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="kanban-col">
+              <h3>Aceitos</h3>
+              <div class="list">
+                <div class="pedido-card">
+                  <h4>Pedido #D118</h4>
+                  <p>Cliente: Maria • iFood</p>
+                  <p>Total: R$ 81,00</p>
+                  <div class="mt-4">
+                    <span class="badge warning">Enviando à cozinha</span>
+                  </div>
+                </div>
+                <div class="pedido-card">
+                  <h4>Pedido #D117</h4>
+                  <p>Cliente: Bia • iFood</p>
+                  <p>Total: R$ 46,00</p>
+                  <div class="mt-4">
+                    <span class="badge warning">Em separação</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="kanban-col">
+              <h3>Em preparo / Saída</h3>
+              <div class="list">
+                <div class="pedido-card">
+                  <h4>Pedido #D115</h4>
+                  <p>Cliente: João • iFood</p>
+                  <p>Total: R$ 63,00</p>
+                  <div class="mt-4">
+                    <span class="badge success">Saiu para entrega</span>
+                  </div>
+                </div>
+                <div class="pedido-card">
+                  <h4>Pedido #D114</h4>
+                  <p>Cliente: Carla • iFood</p>
+                  <p>Total: R$ 28,00</p>
+                  <div class="mt-4">
+                    <span class="badge success">Pronto para retirada</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card mt-6">
+            <h3>Status da Integração</h3>
+            <div class="row mt-4">
+              <span class="badge success">Conectado ao iFood</span>
+              <span class="badge info">Última sincronização: 14:32</span>
+              <span class="badge warning">47 produtos sincronizados</span>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

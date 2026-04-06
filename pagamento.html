@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagamento • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Caixa</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="caixa.html">Novo Pedido</a>
+          <a class="nav-link" data-role-nav href="pagamento.html">Pagamento</a>
+          <a class="nav-link" data-role-nav href="delivery-caixa.html"
+            >Pedidos Delivery</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>Carlos Silva</strong>
+          <span>Caixa</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Pagamento</h2>
+            <p>Fechamento e recebimento do pedido</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="card" style="max-width: 760px">
+            <h3>Finalizar Pagamento</h3>
+            <p>Pedido #1045 • Cliente: João • Total: R$ 61,00</p>
+            <div class="grid grid-2 mt-6">
+              <a class="btn light" href="#">Dinheiro</a>
+              <a class="btn light" href="#">PIX</a>
+              <a class="btn light" href="#">Cartão Débito</a>
+              <a class="btn light" href="#">Cartão Crédito</a>
+            </div>
+            <div class="grid grid-2 mt-6">
+              <div>
+                <label class="label">Valor recebido</label
+                ><input class="input" placeholder="R$ 0,00" />
+              </div>
+              <div>
+                <label for="exchange" class="label">Troco</label
+                ><input id="exchange" class="input" value="R$ 8,00" />
+              </div>
+            </div>
+            <div class="row mt-6">
+              <a class="btn primary" href="caixa.html">Confirmar Pagamento</a>
+              <a class="btn light" href="caixa.html">Voltar</a>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

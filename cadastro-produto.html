@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro de Produto • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Administrador</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="admin.html">Dashboard</a>
+          <a class="nav-link" data-role-nav href="produtos.html">Produtos</a>
+          <a class="nav-link" data-role-nav href="usuarios.html">Usuários</a>
+          <a class="nav-link" data-role-nav href="delivery.html"
+            >Delivery / iFood</a
+          >
+          <a class="nav-link" data-role-nav href="relatorios.html"
+            >Relatórios</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>Gabriel Lohan</strong>
+          <span>Administrador</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Cadastro de Produto</h2>
+            <p>Formulário visual de cadastro de item</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="card" style="max-width: 900px">
+            <h3>Novo Produto</h3>
+            <div class="grid grid-2 mt-5">
+              <div>
+                <label class="label">Nome do produto</label
+                ><input class="input" placeholder="Ex.: X-Burguer" />
+              </div>
+              <div>
+                <label for="categories" class="label">Categoria</label>
+                <select id="categories" class="select">
+                  <option>Lanches</option>
+                  <option>Pizzas</option>
+                  <option>Bebidas</option>
+                </select>
+              </div>
+              <div>
+                <label class="label">Preço</label
+                ><input class="input" placeholder="R$ 0,00" />
+              </div>
+              <div>
+                <label for="status" class="label">Status</label>
+                <select id="status" class="select">
+                  <option>Ativo</option>
+                  <option>Inativo</option>
+                </select>
+              </div>
+            </div>
+            <div class="mt-5">
+              <label class="label">Descrição</label
+              ><textarea
+                class="textarea"
+                rows="6"
+                placeholder="Descrição do produto..."
+              ></textarea>
+            </div>
+            <div class="row mt-6">
+              <a class="btn primary" href="produtos.html">Salvar Produto</a>
+              <a class="btn light" href="produtos.html">Cancelar</a>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

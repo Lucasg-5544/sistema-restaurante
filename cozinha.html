@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel da Cozinha • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Cozinha</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="cozinha.html"
+            >Painel da Cozinha</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>José Isaias</strong>
+          <span>Cozinha</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Painel da Cozinha</h2>
+            <p>Acompanhamento visual dos pedidos em preparo</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="kanban">
+            <div class="kanban-col">
+              <h3>Novos</h3>
+              <div class="list">
+                <div class="pedido-card">
+                  <h4>Pedido #1050</h4>
+                  <p>Mesa 03 • 2x X-Burguer • 1x Batata</p>
+                  <p>Obs: sem cebola</p>
+                  <div class="mt-4">
+                    <span class="badge info">Aguardando início</span>
+                  </div>
+                </div>
+                <div class="pedido-card">
+                  <h4>Pedido #1051</h4>
+                  <p>Balcão • 1x Pizza Frango</p>
+                  <p>Obs: borda recheada</p>
+                  <div class="mt-4"><span class="badge info">Novo</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="kanban-col">
+              <h3>Em Preparo</h3>
+              <div class="list">
+                <div class="pedido-card">
+                  <h4>Pedido #1048</h4>
+                  <p>Retirada • 1x Pizza Calabresa • 1x Suco</p>
+                  <p>Tempo: 14 min</p>
+                  <div class="mt-4">
+                    <span class="badge warning">Preparando</span>
+                  </div>
+                </div>
+                <div class="pedido-card">
+                  <h4>Pedido #1047</h4>
+                  <p>iFood • 2x X-Salada</p>
+                  <p>Tempo: 9 min</p>
+                  <div class="mt-4">
+                    <span class="badge warning">Preparando</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="kanban-col">
+              <h3>Prontos</h3>
+              <div class="list">
+                <div class="pedido-card">
+                  <h4>Pedido #1042</h4>
+                  <p>Mesa 07 • 1x Lasanha</p>
+                  <p>Aguardando retirada do balcão</p>
+                  <div class="mt-4">
+                    <span class="badge success">Pronto</span>
+                  </div>
+                </div>
+                <div class="pedido-card">
+                  <h4>Pedido #1041</h4>
+                  <p>iFood • 1x Batata + 1x Refri</p>
+                  <p>Embalado para entrega</p>
+                  <div class="mt-4">
+                    <span class="badge success">Pronto</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

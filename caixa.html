@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDV / Novo Pedido • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Caixa</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="caixa.html">Novo Pedido</a>
+          <a class="nav-link" data-role-nav href="pagamento.html">Pagamento</a>
+          <a class="nav-link" data-role-nav href="delivery-caixa.html"
+            >Pedidos Delivery</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>João Gustavo</strong>
+          <span>Caixa</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>PDV / Novo Pedido</h2>
+            <p>Operação do caixa e abertura de pedidos</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="grid" style="grid-template-columns: 280px 1fr 360px">
+            <div class="card">
+              <h3>Categorias</h3>
+              <div class="list mt-4">
+                <a class="btn light" href="#">Lanches</a>
+                <a class="btn light" href="#">Pizzas</a>
+                <a class="btn light" href="#">Bebidas</a>
+                <a class="btn light" href="#">Porções</a>
+                <a class="btn light" href="#">Sobremesas</a>
+              </div>
+              <div class="mt-6">
+                <label class="label">Buscar produto</label>
+                <input class="input" placeholder="Ex.: X-Burguer" />
+              </div>
+            </div>
+            <div class="card">
+              <div class="row-between">
+                <h3>Produtos</h3>
+                <span class="badge info">PDV</span>
+              </div>
+              <div class="products-grid mt-5">
+                <div class="product-tile">
+                  <h4>X-Burguer</h4>
+                  <p>Pão, hambúrguer e queijo</p>
+                  <strong>R$ 18,00</strong>
+                </div>
+                <div class="product-tile">
+                  <h4>X-Salada</h4>
+                  <p>Com alface e tomate</p>
+                  <strong>R$ 20,00</strong>
+                </div>
+                <div class="product-tile">
+                  <h4>Pizza Frango</h4>
+                  <p>8 fatias</p>
+                  <strong>R$ 45,00</strong>
+                </div>
+                <div class="product-tile">
+                  <h4>Calabresa</h4>
+                  <p>Pizza tradicional</p>
+                  <strong>R$ 42,00</strong>
+                </div>
+                <div class="product-tile">
+                  <h4>Coca-Cola 1L</h4>
+                  <p>Bebida</p>
+                  <strong>R$ 10,00</strong>
+                </div>
+                <div class="product-tile">
+                  <h4>Batata Frita</h4>
+                  <p>Porção média</p>
+                  <strong>R$ 15,00</strong>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="row-between">
+                <h3>Pedido Atual</h3>
+                <span class="badge warning">Mesa 04</span>
+              </div>
+              <p>Cliente: João • Salão</p>
+              <table class="mt-4">
+                <tr>
+                  <th>Item</th>
+                  <th>Qtd.</th>
+                  <th>Total</th>
+                </tr>
+                <tr>
+                  <td>X-Burguer</td>
+                  <td>2</td>
+                  <td>R$ 36,00</td>
+                </tr>
+                <tr>
+                  <td>Coca-Cola 1L</td>
+                  <td>1</td>
+                  <td>R$ 10,00</td>
+                </tr>
+                <tr>
+                  <td>Batata Frita</td>
+                  <td>1</td>
+                  <td>R$ 15,00</td>
+                </tr>
+              </table>
+              <div class="total-box mt-5">
+                <div class="row-between">
+                  <span>Subtotal</span><strong>R$ 61,00</strong>
+                </div>
+                <div class="row-between mt-3">
+                  <span>Taxa</span><strong>R$ 0,00</strong>
+                </div>
+                <hr
+                  style="
+                    border: none;
+                    border-top: 1px solid rgba(255, 255, 255, 0.15);
+                    margin: 18px 0;
+                  "
+                />
+                <div class="row-between">
+                  <span>Total</span>
+                  <div class="big">R$ 61,00</div>
+                </div>
+              </div>
+              <div class="grid grid-2 mt-5">
+                <a class="btn light" href="cozinha.html">Enviar p/ Cozinha</a>
+                <a class="btn primary" href="pagamento.html">Finalizar Venda</a>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

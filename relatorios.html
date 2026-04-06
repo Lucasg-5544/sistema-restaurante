@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relatórios • Protótipo PDV</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <small>Protótipo Acadêmico</small>
+          <h1>Painel Administrador</h1>
+        </div>
+        <nav>
+          <a class="nav-link" data-role-nav href="admin.html">Dashboard</a>
+          <a class="nav-link" data-role-nav href="produtos.html">Produtos</a>
+          <a class="nav-link" data-role-nav href="usuarios.html">Usuários</a>
+          <a class="nav-link" data-role-nav href="delivery.html"
+            >Delivery / iFood</a
+          >
+          <a class="nav-link" data-role-nav href="relatorios.html"
+            >Relatórios</a
+          >
+        </nav>
+        <div class="user-box">
+          <p>Usuário logado</p>
+          <strong>Gabriel Lohan</strong>
+          <span>Administrador</span>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2>Relatórios</h2>
+            <p>Visão resumida para análise gerencial</p>
+          </div>
+          <div class="row">
+            <a class="btn light" href="index.html">Trocar perfil</a>
+            <a class="btn dark" href="index.html">Sair</a>
+          </div>
+        </header>
+        <main class="main">
+          <div class="row">
+            <select title="period" class="select">
+              <option>Hoje</option>
+              <option>Últimos 7 dias</option>
+              <option>Este mês</option>
+            </select>
+            <select title="catrgories" class="select">
+              <option>Vendas</option>
+              <option>Pedidos</option>
+              <option>Produtos</option>
+            </select>
+            <a class="btn primary" href="#">Gerar Relatório</a>
+          </div>
+          <div class="grid grid-3 mt-6">
+            <div class="card kpi">
+              <div class="label">Total vendido</div>
+              <div class="value">R$ 2.450,00</div>
+            </div>
+            <div class="card kpi">
+              <div class="label">Pedidos</div>
+              <div class="value">83</div>
+            </div>
+            <div class="card kpi">
+              <div class="label">Forma mais usada</div>
+              <div class="value" style="font-size: 24px">PIX</div>
+            </div>
+          </div>
+          <div class="grid grid-2 mt-6">
+            <div class="card">
+              <h3>Resumo</h3>
+              <table>
+                <tr>
+                  <th>Métrica</th>
+                  <th>Valor</th>
+                </tr>
+                <tr>
+                  <td>Ticket médio</td>
+                  <td>R$ 29,50</td>
+                </tr>
+                <tr>
+                  <td>Produto campeão</td>
+                  <td>X-Burguer</td>
+                </tr>
+                <tr>
+                  <td>Horário de pico</td>
+                  <td>19h às 21h</td>
+                </tr>
+                <tr>
+                  <td>Pedidos delivery</td>
+                  <td>17</td>
+                </tr>
+              </table>
+            </div>
+            <div class="card">
+              <h3>Distribuição por pagamento</h3>
+              <div
+                style="
+                  height: 260px;
+                  border-radius: 22px;
+                  background: linear-gradient(180deg, #f8fafc, #e2e8f0);
+                  border: 1px solid var(--line);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+              >
+                <div
+                  style="
+                    width: 220px;
+                    height: 220px;
+                    border-radius: 50%;
+                    background: conic-gradient(
+                      #2563eb 0 42%,
+                      #16a34a 42% 72%,
+                      #eab308 72% 88%,
+                      #dc2626 88% 100%
+                    );
+                  "
+                ></div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
